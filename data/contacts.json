@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ananya Sen",
+    "phone": "9876543210",
+    "category": "Doctors",
+    "notes": "Family doctor",
+    "favorite": true
+  },
+  {
+    "id": 2,
+    "name": "Riya Sharma",
+    "phone": "9876501234",
+    "category": "Friends",
+    "notes": "College friend",
+    "favorite": false
+  },
+  {
+    "id": 3,
+    "name": "Home Help Service",
+    "phone": "9123456780",
+    "category": "Household Workers",
+    "notes": "Morning visit",
+    "favorite": false
+  }
+]
